@@ -1,0 +1,41 @@
+<header class="lesson-head">
+<h1>SMART hedef ve SWOT analizi</h1>
+<p class="lead">“Yazın staj yapmak istiyorum.” Bugün hangi adımı atarsan cuma günü ilerlemeni ölçebilirsin?</p>
+<a href="https://github.com/AkdenizOS/KPD-102-Kariyer-Planlama/blob/main/resources/books/kariyer-planlama.pdf">Ders kitabı · s. 11–14</a> · <a href="https://github.com/AkdenizOS/KPD-102-Kariyer-Planlama/blob/main/resources/notes/ders-bilgi-formu.pdf">Ders bilgi formu</a>
+</header>
+<article class="lesson">
+<section class="lsec" id="hedef-1" data-min="3">
+<h2>Kontrolündeki sonucu seç</h2>
+<p>Staja kabul kararını işveren verir. Başvuru dosyanı hazırlamak ve göndermek senin elinde. Bu hafta iki uygun ilan seçtiğini varsay.</p>
+<div class="box box--intuition">SMART hedef belirli (Specific), ölçülebilir (Measurable), ulaşılabilir (Achievable), amaçla ilgili (Relevant) ve süreli (Time-bound) olmalı.</div>
+<div class="quiz" id="hedef-q1"><p class="quiz__q">“İki başvuru göndereceğim” ifadesinde hangi ölçüt açıkça eksik?</p>
+<button class="quiz__opt" data-correct>Son tarih<span class="why">İki sayısı ölçü verir, bitiş gününü vermez.</span></button>
+<button class="quiz__opt">Adet<span class="why">İki sayısı ölçü verir, bitiş gününü vermez.</span></button>
+</div>
+</section>
+<section class="lsec" id="hedef-2" data-min="3">
+<h2>Hedefi adım adım daralt</h2>
+<p>İki akşamın var ve her dosya bir akşam sürüyor. $2\times1=2$ akşamlık iş takvime sığıyor. Bir akşamı kaybedersen hedefi nasıl güncellersin?</p>
+<div class="box box--rule">Hedefin yapılabilirliğini zaman bütçesiyle, ilgisini seçtiğin kariyer yönüyle denetle.</div>
+<div id="hedef-adim" style="color:var(--ink)"></div>
+</section>
+<section class="lsec" id="hedef-3" data-min="3">
+<h2>SWOT ile engeli ayır</h2>
+<p>Güçlü ve zayıf yönler iç koşulları, fırsat ve tehditler çevreyi anlatır. Önce koşulun kaynağını, sonra hedefe etkisini sor.</p>
+<div class="box box--example">Çalışan bir portföy güçlü yön, eksik proje açıklaması zayıf yön, yeni ilan fırsat, başvuru süresinin kısalması tehdittir.</div>
+<div class="quiz" id="hedef-q2"><p class="quiz__q">Şirketin staj kontenjanını azaltması SWOT içinde nereye girer?</p>
+<button class="quiz__opt">Zayıf yön<span class="why">Kontenjan kararı dışarıdan gelir ve olumsuz etki yapar.</span></button>
+<button class="quiz__opt" data-correct>Tehdit<span class="why">Kontenjan kararı dışarıdan gelir ve olumsuz etki yapar.</span></button>
+</div>
+</section>
+<div class="box box--trap">Ulaşılabilirliği yalnızca isteğin gücüyle değerlendirme. Takvimde yer ayır.</div>
+</article>
+<script>
+(() => {
+  const frames = [["Staja hazırlanacağım.", "Hangi alana yöneliyorsun?"], ["Mobil geliştirme stajlarına başvuracağım.", "Tamamlanma ölçütü ekle."], ["Cuma akşamına kadar iki mobil geliştirme stajına başvuracağım.", "Gönderim kayıtlarıyla kontrol et."]].map(([text, caption]) => ({text, caption}));
+  Lab.stepper(document.getElementById("hedef-adim"), {
+    title: "Hedefi adım adım daralt", frames,
+    render(frame, index, stage) { stage.textContent = frame.text; }
+  });
+})();
+</script>

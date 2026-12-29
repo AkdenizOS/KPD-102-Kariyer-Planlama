@@ -1,0 +1,110 @@
+{
+ "version": 2,
+ "code": "KPD 102",
+ "slug": "kpd-102",
+ "repo": "KPD-102-Kariyer-Planlama",
+ "title": "Kariyer Planlama",
+ "program": "cse",
+ "year": 1,
+ "lead": "Becerilerini örneklerle tanımla, kariyer hedeflerini sınayacak adımlar seç ve ilk özgeçmişini hazırla.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=kariyer-merkezi"
+ },
+ "questions": "exams/questions.json",
+ "parts": [
+  {
+   "title": "Kendini tanı ve hedef belirle",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "kariyer-merkezi",
+     "title": "Kariyer merkezine hangi soruyla gidilir?",
+     "file": "lessons/kariyer-merkezi.html",
+     "min": 9
+    },
+    {
+     "kind": "lesson",
+     "slug": "kendini-tanima",
+     "title": "İlgiden yetkinliğe",
+     "file": "lessons/kendini-tanima.html",
+     "min": 9
+    },
+    {
+     "kind": "lesson",
+     "slug": "hedef",
+     "title": "SMART hedef ve SWOT analizi",
+     "file": "lessons/hedef.html",
+     "min": 9
+    }
+   ]
+  },
+  {
+   "title": "Kariyer seçenekleri ve başvuru",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "kariyer-yolu",
+     "title": "Sektör ve değişim seçeneklerini karşılaştır",
+     "file": "lessons/kariyer-yolu.html",
+     "min": 9
+    },
+    {
+     "kind": "lesson",
+     "slug": "iletisim",
+     "title": "Ekipte geri bildirim",
+     "file": "lessons/iletisim.html",
+     "min": 9
+    },
+    {
+     "kind": "lesson",
+     "slug": "ozgecmis",
+     "title": "İlk özgeçmişte deneyimi anlatmak",
+     "file": "lessons/ozgecmis.html",
+     "min": 9
+    }
+   ]
+  },
+  {
+   "title": "Tekrar",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "Alıştırmalar",
+     "hash": "alistirma",
+     "count": 12
+    }
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "title": "Kariyer Planlama Dersi",
+   "file": "resources/books/kariyer-planlama.pdf",
+   "group": "Kitap"
+  },
+  {
+   "title": "Ders bilgi formu",
+   "file": "resources/notes/ders-bilgi-formu.pdf",
+   "group": "Program"
+  }
+ ],
+ "assignments": [
+  {
+   "title": "Final raporu formu",
+   "file": "assignments/final-raporu-formu.docx"
+  },
+  {
+   "title": "Öğrenci raporu · Word",
+   "file": "assignments/final-raporu.docx"
+  },
+  {
+   "title": "Öğrenci raporu · PDF",
+   "file": "assignments/final-raporu.pdf"
+  },
+  {
+   "title": "Özgeçmiş örneği",
+   "file": "assignments/ozgecmis.pdf"
+  }
+ ]
+}

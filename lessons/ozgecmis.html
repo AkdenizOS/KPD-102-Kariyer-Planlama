@@ -1,0 +1,41 @@
+<header class="lesson-head">
+<h1>İlk özgeçmişte deneyimi anlatmak</h1>
+<p class="lead">Bir staj ilanı kullanıcıyla iletişim deneyimi arıyor. Teknik serviste çalışmış bir öğrenci bu deneyimi tek satırda nasıl anlatabilir?</p>
+<a href="https://github.com/AkdenizOS/KPD-102-Kariyer-Planlama/blob/main/resources/books/kariyer-planlama.pdf">Ders kitabı · s. 94–95</a> · <a href="https://github.com/AkdenizOS/KPD-102-Kariyer-Planlama/blob/main/resources/notes/ders-bilgi-formu.pdf">Ders bilgi formu</a>
+</header>
+<article class="lesson">
+<section class="lsec" id="ozgecmis-1" data-min="3">
+<h2>İlanla eşleşen işi seç</h2>
+<p>Depodaki İngilizce özgeçmişte teknik servis ve müşteri iletişimi aynı deneyimde yer alıyor. Başvuruda hangi görevi önce anlatırsın?</p>
+<div class="box box--intuition">Özgeçmiş (CV) okuru aradığı beceriye yönlendirir. Kullanıcı desteği için müşteriyle yaptığın işi ilk satıra taşı.</div>
+<div class="quiz" id="ozgecmis-q1"><p class="quiz__q">Kullanıcı desteği ilanında hangi deneyim önce gelmeli?</p>
+<button class="quiz__opt">Depo raflarını düzenleme<span class="why">Müşterinin sorununu anlamak destek işinin doğrudan parçasıdır.</span></button>
+<button class="quiz__opt" data-correct>Müşteri sorunlarını dinleme<span class="why">Müşterinin sorununu anlamak destek işinin doğrudan parçasıdır.</span></button>
+</div>
+</section>
+<section class="lsec" id="ozgecmis-2" data-min="3">
+<h2>Bir maddeyi güçlendir</h2>
+<p>Örnek bir öğrenci kulübünde destek taleplerini yanıtladığını düşün. Eylemi yaz, kime hizmet ettiğini ekle, doğrulayabildiğin sonucu belirt.</p>
+<div class="box box--rule">Kayıtta on talepten sekizi çözüldüyse $8/10=0{,}8$ oranını kullanabilirsin. Kayıt yoksa süreci anlat.</div>
+<div id="ozgecmis-adim" style="color:var(--ink)"></div>
+</section>
+<section class="lsec" id="ozgecmis-3" data-min="3">
+<h2>Başvuru öncesi son okuma</h2>
+<p>Yetenek Kapısı için hazırladığın CV ile final raporunu karşılaştır. Raporda gelecek yıl edinmek istediğin becerileri bugün yaptığın işlerden ayır.</p>
+<div class="box box--example">“Mobil uygulama geliştirmeyi hedefliyorum” niyeti belirtir. “Kulübün etkinlik ekranını geliştirdim” tamamlanmış bir görevdir. İkinci ifadeyi ancak işi yaptıysan kullan.</div>
+<div class="quiz" id="ozgecmis-q2"><p class="quiz__q">Ekip projesinde CV hangi bilgiyi açıkça vermeli?</p>
+<button class="quiz__opt" data-correct>Adayın kendi katkısını<span class="why">Kişisel katkı adayın üstlendiği sorumluluğu gösterir.</span></button>
+<button class="quiz__opt">Yalnızca ekip adını<span class="why">Kişisel katkı adayın üstlendiği sorumluluğu gösterir.</span></button>
+</div>
+</section>
+<div class="box box--trap">Örnek özgeçmişten başkasının kişisel bilgilerini veya başarılarını kopyalama.</div>
+</article>
+<script>
+(() => {
+  const frames = [["Destek ekibindeydim.", "Hangi işi yaptın?"], ["Kulüp üyelerinin erişim taleplerini yanıtladım.", "Kayıtlarda sonuç var mı?"], ["Kulüp üyelerinden gelen 10 erişim talebinin 8’ini çözdüm.", "Bu örnekte sayıların dayanağı talep kayıtlarıdır."]].map(([text, caption]) => ({text, caption}));
+  Lab.stepper(document.getElementById("ozgecmis-adim"), {
+    title: "Bir maddeyi güçlendir", frames,
+    render(frame, index, stage) { stage.textContent = frame.text; }
+  });
+})();
+</script>

@@ -1,0 +1,326 @@
+{
+  "version": 2,
+  "papers": [],
+  "sources": {
+    "kitap": "Kariyer Planlama Dersi · TOGÜ KARMER, 2021"
+  },
+  "groups": [
+    {
+      "id": "alistirma",
+      "title": "Alıştırmalar",
+      "exam": "practice",
+      "primary": true,
+      "note": "Ders kitabından hazırlanan özgün sorular."
+    }
+  ],
+  "topics": [
+    {
+      "id": "kariyer-merkezi",
+      "title": "Kariyer merkezine hangi soruyla gidilir?",
+      "lesson": "kariyer-merkezi"
+    },
+    {
+      "id": "kendini-tanima",
+      "title": "İlgiden yetkinliğe",
+      "lesson": "kendini-tanima"
+    },
+    {
+      "id": "hedef",
+      "title": "SMART hedef ve SWOT analizi",
+      "lesson": "hedef"
+    },
+    {
+      "id": "kariyer-yolu",
+      "title": "Sektör ve değişim seçeneklerini karşılaştır",
+      "lesson": "kariyer-yolu"
+    },
+    {
+      "id": "iletisim",
+      "title": "Ekipte geri bildirim",
+      "lesson": "iletisim"
+    },
+    {
+      "id": "ozgecmis",
+      "title": "İlk özgeçmişte deneyimi anlatmak",
+      "lesson": "ozgecmis"
+    }
+  ],
+  "questions": [
+    {
+      "id": "kpd-01",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "kariyer-merkezi"
+      ],
+      "stem": "İlanları buluyor ama mülakatta projeni anlatamıyorsun. Hangi hizmet doğrudan yardımcı olur?",
+      "options": [
+        "İlan bildirimi",
+        "Deneme mülakatı",
+        "Burs takvimi"
+      ],
+      "answer": 1,
+      "why": "Deneme mülakatında yanıtını sesli verir ve geri bildirim alırsın.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 27–30"
+    },
+    {
+      "id": "kpd-02",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "kariyer-merkezi"
+      ],
+      "stem": "Bir kariyer etkinliğinde rolün günlük işlerini öğrenmek için ne sorarsın?",
+      "options": [
+        "Kaç kişi etkinliğe katıldı?",
+        "Şirket hangi yıl kuruldu?",
+        "Son iş gününüz hangi görevlerle geçti?"
+      ],
+      "answer": 2,
+      "why": "Yakın bir iş günü somut görevlerin örneğini verir.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 27–30"
+    },
+    {
+      "id": "kpd-03",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "kendini-tanima"
+      ],
+      "stem": "Bir öğrenci ağ protokolünün kurallarını açıklıyor. Doğrudan hangi özellik gözlenir?",
+      "options": [
+        "Bilgi",
+        "Girişkenlik",
+        "El becerisi"
+      ],
+      "answer": 0,
+      "why": "Kuralları açıklama kavramsal bilgiye kanıt sağlar.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 4–14"
+    },
+    {
+      "id": "kpd-04",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "kendini-tanima"
+      ],
+      "stem": "Hangi kayıt teknik becerinin uygulandığını gösterir?",
+      "options": [
+        "Veritabanlarına ilgi duyuyorum",
+        "Dersin izlencesini aldım",
+        "Hatalı sorguyu düzelttim ve çıktıyı sınadım"
+      ],
+      "answer": 2,
+      "why": "Düzeltme ve sınama gözlenebilir teknik eylemlerdir.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 4–14"
+    },
+    {
+      "id": "kpd-05",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "hedef"
+      ],
+      "stem": "Bir hedefin Relevant ölçütünü hangi soru sınar?",
+      "options": [
+        "Ne zaman bitecek?",
+        "Bu iş seçtiğim role nasıl katkı sağlar?",
+        "Kaç çıktı üreteceğim?"
+      ],
+      "answer": 1,
+      "why": "İlgililik hedef ile kariyer yönü arasındaki bağdır.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 11–14"
+    },
+    {
+      "id": "kpd-06",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "hedef"
+      ],
+      "stem": "Ücretsiz bir atölye açıldı ve henüz katılmadın. SWOT karşılığı nedir?",
+      "options": [
+        "Fırsat",
+        "Güçlü yön",
+        "Zayıf yön"
+      ],
+      "answer": 0,
+      "why": "Atölye çevrenin sunduğu bir imkândır. Beceri kazanımı daha sonra değerlendirilebilir.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 11–14"
+    },
+    {
+      "id": "kpd-07",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "kariyer-yolu"
+      ],
+      "stem": "Ulusal ve uluslararası iki STK arasında görev seçiyorsun. Hangisi doğrudan karşılaştırılabilir?",
+      "options": [
+        "Logo renkleri",
+        "Haftalık sorumluluklar",
+        "Web adresi uzunluğu"
+      ],
+      "answer": 1,
+      "why": "Aynı ölçütle görev içeriğini karşılaştırabilirsin.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 21–28, 34–41"
+    },
+    {
+      "id": "kpd-08",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "kariyer-yolu"
+      ],
+      "stem": "Bir girişim fikrinde kullanıcı ihtiyacını ilk elden nasıl araştırırsın?",
+      "options": [
+        "Şirket ismi seçerek",
+        "Kartvizit bastırarak",
+        "Hedef kullanıcılarla yaşadıkları sorunu konuşarak"
+      ],
+      "answer": 2,
+      "why": "Kullanıcının deneyimi sorunun hangi koşullarda ortaya çıktığını gösterir.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 21–28, 34–41"
+    },
+    {
+      "id": "kpd-09",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "iletisim"
+      ],
+      "stem": "Görüntülü görüşmede ses kesilince bazı kelimeler kayboldu. Süreci ne etkiledi?",
+      "options": [
+        "Gürültü",
+        "Geri bildirim",
+        "Empati"
+      ],
+      "answer": 0,
+      "why": "İletiyi bozan teknik kesinti gürültü işlevi görür.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 43–53, 70"
+    },
+    {
+      "id": "kpd-10",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "iletisim"
+      ],
+      "stem": "Hangi davranış ekip içinde hassas beceri (soft skill) örneğidir?",
+      "options": [
+        "Kodu derlemek",
+        "Dosyayı sıkıştırmak",
+        "İki görüşü özetleyip ortak çözüm aramak"
+      ],
+      "answer": 2,
+      "why": "Uzlaşma arayışı dinleme ve iş birliği gerektirir.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 43–53, 70"
+    },
+    {
+      "id": "kpd-11",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "ozgecmis"
+      ],
+      "stem": "Henüz tamamlanmamış bir eğitim nasıl sunulur?",
+      "options": [
+        "Sertifika alınmış gibi",
+        "Devam ettiğini belirterek",
+        "İş deneyimi olarak"
+      ],
+      "answer": 1,
+      "why": "Eğitimin durumu doğru aktarılmalıdır.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 94–95"
+    },
+    {
+      "id": "kpd-12",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "ozgecmis"
+      ],
+      "stem": "Hangi CV maddesi somut bir iş örneğidir?",
+      "options": [
+        "Kayıt ekranı için hata mesajlarını yazdım",
+        "Çok çalışkanım",
+        "Yeniliklere açığım"
+      ],
+      "answer": 0,
+      "why": "Ekran ve üretilen metin görevin kapsamını gösterir.",
+      "ref": "Alıştırma · KPD 102 slaytları",
+      "sources": [
+        "kitap"
+      ],
+      "note": "Ders kitabı, s. 94–95"
+    }
+  ]
+}
